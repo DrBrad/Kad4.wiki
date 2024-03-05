@@ -1,4 +1,5 @@
-Creating your first project.
+Creating your first project
+-----
 
 This will allow you to join an already running Kademlia Node
 ```java
