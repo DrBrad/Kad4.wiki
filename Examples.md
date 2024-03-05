@@ -1,5 +1,4 @@
 Creating your first project.
-Below is an example of how you might create a Kademlia Node.
 
 This will allow you to join an already running Kademlia Node
 ```java
