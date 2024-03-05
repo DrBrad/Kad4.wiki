@@ -11,3 +11,46 @@ This will allow you to become a genesis for a network.
 Kademlia kad = new Kademlia();
 kad.bind(6881);
 ```
+
+Here is some information you can get from Kademlia
+```java
+kad.getRoutingTable().getDerivedUID(); //GETS DERIVED UID
+kad.getRoutingTable().getConsensusExternalAddress(); //GETS THE ADDRESS BASED ON WHAT OTHER NODES RESPOND WITH (COULD BE LOCAL IF ALL NODES RESPOND WITH LOCAL IP)
+```
+
+UPnP port forwarding
+```java
+kad.getUPnP().forward(6881);
+```
+
+Requiring Secure UID. By default Secure UID is set to true.
+```java
+kad.getRoutingTable.setSecureOnly(false); //DISABLES SECURE UID REQUIREMENT
+```
+
+Sending Message
+```java
+PingRequest request = new PingRequest();
+request.setDestination(/*InetSocketAddress*/);
+
+RequestEvent event = new RequestEvent(request); //YOU CAN PASS NODE AS SECOND ARGUMENT WITH REQUESTS
+event.setResponseCallback(new ResponseCallback(){
+    @Override
+    public void onResponse(ResponseEvent event){
+    }
+
+    @Override
+    public void onErrorResponse(ResponseEvent event){
+    }
+
+    @Override
+    public void onStalled(StalledEvent event){
+    }
+});
+
+try{
+    kad.getServer().send(event);
+}catch(IOException e){
+    e.printStackTrace();
+}
+```
