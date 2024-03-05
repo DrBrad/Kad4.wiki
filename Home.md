@@ -7,6 +7,7 @@ Distributed Hash tables don't have allot of documentation online nor are their m
 What is Kademlia
 -----
 Kademlia is a DHT (Distributed Hash Table) which means it stores data using hashes of the values as keys and it is stored distributed. Hash Table Example
+
 | Key | Value |
 | 2aae6c35c94fcfb415dbe95f408b9ce91ee846ed | hello world |
 | 5c886dd284a2ae7d3d57a2b914b7d04a4429053f | bla bla bla |
