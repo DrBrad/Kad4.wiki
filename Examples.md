@@ -12,7 +12,10 @@ Kademlia kad = new Kademlia();
 kad.bind(6881);
 ```
 
-Here is some information you can get from Kademlia
+Node Information
+-----
+Here is how you can get node information from Kademlia
+
 ```java
 kad.getRoutingTable().getDerivedUID(); //GETS DERIVED UID
 kad.getRoutingTable().getConsensusExternalAddress(); //GETS THE ADDRESS BASED ON WHAT OTHER NODES RESPOND WITH (COULD BE LOCAL IF ALL NODES RESPOND WITH LOCAL IP)
@@ -23,12 +26,18 @@ UPnP port forwarding
 kad.getUPnP().forward(6881);
 ```
 
+Secure UID Requirement
+-----
 Requiring Secure UID. By default Secure UID is set to true.
+
 ```java
 kad.getRoutingTable.setSecureOnly(false); //DISABLES SECURE UID REQUIREMENT
 ```
 
 Sending Message
+-----
+Here is an example of how to send a request.
+
 ```java
 PingRequest request = new PingRequest();
 request.setDestination(/*InetSocketAddress*/);
