@@ -44,6 +44,7 @@ PingRequest request = new PingRequest();
 request.setDestination(/*InetSocketAddress*/);
 
 RequestEvent event = new RequestEvent(request); //YOU CAN PASS NODE AS SECOND ARGUMENT WITH REQUESTS
+//CALLBACK IS NOT REQUIRED
 event.setResponseCallback(new ResponseCallback(){
     @Override
     public void onResponse(ResponseEvent event){
