@@ -1,6 +1,6 @@
 ### Table of Contents
 - [[Home|home]]
-- [[Examples|examples]]
+- [[Examples|Examples]]
 
-- [[Documentation|documentation]]
-  - [[Kademlia|doc-kademlia]]
+- [[Documentation|Documentation]]
+  - [[Kademlia|Doc-Kademlia]]
