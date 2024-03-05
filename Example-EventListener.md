@@ -1,4 +1,4 @@
-Creating your own message type
+Creating your own event listener
 -----
 
 You will first need to create an EventListener. Here is an example of how to create one.
