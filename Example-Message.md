@@ -8,7 +8,7 @@ You will first need to create a request type and a response type, unless you are
 
 ```java
 @Message(method = "name", type = MessageType.REQ_MSG)
-public class Name extends MessageBase {
+public class Name extends MethodMessageBase {
 
     public Name(byte[] tid){
         super(tid);
