@@ -1,7 +1,7 @@
 Creating your own message type
 -----
 
-You will first need to create a request type and a response type, unless you are making an error message in which case you only need to create the error message. Here is an example of how to create a message.
+You will first need to create a request type and a response type. Here is an example of how to create a message.
 
 > [!NOTE]
 > We recommend you set the method as all lowercase string as ping and find_node are already set this way. This is a case sensative protocol.
