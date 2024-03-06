@@ -51,7 +51,7 @@ event.setResponseCallback(new ResponseCallback(){
     }
 
     @Override
-    public void onErrorResponse(ResponseEvent event){
+    public void onErrorResponse(ErrorResponseEvent event){
     }
 
     @Override
