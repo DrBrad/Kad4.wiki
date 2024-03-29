@@ -35,5 +35,5 @@ Registering Message
 After you have created your class you need Kademlia to recognize your newly created message. You can do so by registering the message here is an example.
 ```java
 Kademlia kad = new Kademlia();
-kad.registerMessage(Name.class);
+kad.getServer().registerMessage(Name.class);
 ```
