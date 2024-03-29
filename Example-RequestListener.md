@@ -22,5 +22,5 @@ Registering EventListener
 After you have created your class you need Kademlia to recognize your newly created listener. You can do so by registering the message here is an example.
 ```java
 Kademlia kad = new Kademlia();
-kad.registerRequestListener(Listener.class);
+kad.getServer().registerRequestListener(Listener.class);
 ```
