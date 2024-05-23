@@ -32,7 +32,15 @@ Secure UID Requirement
 Requiring Secure UID. By default Secure UID is set to true.
 
 ```java
-kad.getRoutingTable.setSecureOnly(false); //DISABLES SECURE UID REQUIREMENT
+kad.getRoutingTable().setSecureOnly(false); //DISABLES SECURE UID REQUIREMENT
+```
+
+Secure UID Requirement
+-----
+For local networks and testing make sure to enable Bogon.
+
+```java
+kad.getServer().setAllowBogon(true); //ALLOWS BOGON PACKET SENDING AND RECEIVING
 ```
 
 Sending Message
