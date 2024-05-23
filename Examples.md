@@ -35,7 +35,7 @@ Requiring Secure UID. By default Secure UID is set to true.
 kad.getRoutingTable().setSecureOnly(false); //DISABLES SECURE UID REQUIREMENT
 ```
 
-Secure UID Requirement
+Bogon Packet Checks
 -----
 For local networks and testing make sure to enable Bogon.
 
