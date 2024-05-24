@@ -3,9 +3,6 @@ Creating your own event listener
 
 You will first need to create an EventListener. Here is an example of how to create one.
 
-> [!NOTE]
-> EventListeners are triggered before callbacks are
-
 ```java
 public class Listener extends RequestListener {
 
