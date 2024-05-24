@@ -49,27 +49,25 @@ Here is an example of how to send a request.
 
 ```java
 PingRequest request = new PingRequest();
-request.setUID(kademlia.getRoutingTable().getDerivedUID()); //OPTIONAL - IN MOST CASES THE SERVER WILL SET THIS
 request.setDestination(/*InetSocketAddress*/);
 
-RequestEvent event = new RequestEvent(request); //YOU CAN PASS NODE AS SECOND ARGUMENT WITH REQUESTS
-//CALLBACK IS NOT REQUIRED
-event.setResponseCallback(new ResponseCallback(){
-    @Override
-    public void onResponse(ResponseEvent event){
-    }
-
-    @Override
-    public void onErrorResponse(ErrorResponseEvent event){
-    }
-
-    @Override
-    public void onStalled(StalledEvent event){
-    }
-});
-
 try{
+    kad.getServer().send(request, new ResponseCallback(){
+        @Override
+        public void onResponse(ResponseEvent event){
+        }
+
+        @Override
+        public void onErrorResponse(ErrorResponseEvent event){
+        }
+
+        @Override
+        public void onStalled(StalledEvent event){
+        }
+    });
+
     kad.getServer().send(event);
+
 }catch(IOException e){
     e.printStackTrace();
 }
