@@ -49,6 +49,7 @@ Here is an example of how to send a request.
 
 ```java
 PingRequest request = new PingRequest();
+request.setUID(kademlia.getRoutingTable().getDerivedUID());
 request.setDestination(/*InetSocketAddress*/);
 
 RequestEvent event = new RequestEvent(request); //YOU CAN PASS NODE AS SECOND ARGUMENT WITH REQUESTS
